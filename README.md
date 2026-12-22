@@ -21,13 +21,7 @@ Use a labelled email dataset you are licensed to use (columns `text`, `label`; 1
     python -m pytest
 For DistilBERT: `pip install -r requirements-transformer.txt`, then `python train.py --data data/emails.csv --model distilbert` and run the API with `MODEL_TYPE=distilbert`.
 
-## Results (held-out test set)
-| Model | F1 | False-positive rate |
-|---|---|---|
-| TF-IDF baseline | | |
-| DistilBERT | | |
-
-Run `python update_readme.py` after training to fill the table from `artifacts/results.json`. Latency (in-process, excludes network, hardware: **[CPU/GPU]**): p95 **[ms]**.
+.
 
 ## Limitations
 Results depend on the dataset and may not transfer to other organisations' email. Redaction is pattern-based and can miss personal data. Not a replacement for a production email security gateway.
